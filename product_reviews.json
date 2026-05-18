@@ -1,0 +1,23 @@
+{
+    "product": {
+        "name": "10-in-1 Convertible Shawl",
+        "average_rating": 5.0,
+        "total_reviews": 2,
+        "rating_count": 2,
+        "recommended_ratio": 1.0
+    },
+    "reviews": [
+        {
+            "headline": "Looks great",
+            "comment": "Bad photo shop where the models arm comes out at waist height....",
+            "user": "Buckeye",
+            "rating": 5
+        },
+        {
+            "headline": "I don't have this yet. Very cool!!!!!! Looking!!!!",
+            "comment": "Love your stuff! This is super cool!!!",
+            "user": "Lee",
+            "rating": 5
+        }
+    ]
+}

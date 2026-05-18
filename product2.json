@@ -1,0 +1,75 @@
+{
+    "product": {
+        "item_id": 59999,
+        "name": "10-in-1 Convertible Shawl",
+        "product_url": "https://www.uncommongoods.com/product/10-in-1-convertible-shawl",
+        "description": "Can you fashion your shawl into a cozy wrap, comfy cape, warming scarf, and then back again? If not, meet your new favorite must-have: a soft, versatile accessory that can be worn 10 different ways and transitions between looks with ease.&#13;\n&#13;\n<br><br>&#13;\n<ul>&#13;\n<li>Buttery soft fabric drapes beautifully over all body shapes and sizes.</li>&#13;\n<li>Available in <b>Black</b>, <b>Burgundy</b>, and <b>Cobalt</b>.</li>&#13;\n<li>Shawl is 95% rayon and 5% spandex.</li>&#13;\n<li>Made in California.</li>&#13;\n</ul>",
+        "tag_line": "Cozy, convertible shawl easily transitions into 10 unique ways to wear it.",
+        "size_info": "72\" L X 57\" W",
+        "materials": [
+            "5% spandex",
+            "95% rayon"
+        ],
+        "care_instructions": "Hand wash or gentle cycle cold. Lay flat to dry.",
+        "images": [
+            "https://www.uncommongoods.com/images/items/59900/59999_3_360px.jpg",
+            "https://www.uncommongoods.com/images/items/59900/59999_1_360px.jpg",
+            "https://www.uncommongoods.com/images/items/59900/59999_5_360px.jpg",
+            "https://www.uncommongoods.com/images/items/59900/59999_2_360px.jpg"
+        ],
+        "key_features": [
+            {
+                "feature": "10 different ways to wear - transforms from shawl to wrap, cape, scarf and more",
+                "rank": 1
+            },
+            {
+                "feature": "Buttery soft fabric with stretch - 95% rayon, 5% spandex drapes beautifully on all body types",
+                "rank": 2
+            },
+            {
+                "feature": "Generous oversized dimensions - 72 inches long by 57 inches wide for maximum coverage",
+                "rank": 3
+            },
+            {
+                "feature": "Easy care maintenance - hand wash or gentle machine cycle, lay flat to dry",
+                "rank": 4
+            },
+            {
+                "feature": "Made in USA quality - crafted in California with premium materials",
+                "rank": 5
+            }
+        ]
+    },
+    "variants": [
+        {
+            "sku": 599990000000,
+            "item_id": 59999,
+            "color": "Black",
+            "price": 54.0,
+            "inventory": 23,
+            "upc": "614347660027",
+            "number_sold": 282,
+            "variant_url": "https://www.uncommongoods.com/product/10-in-1-convertible-shawl/599990000000"
+        },
+        {
+            "sku": 599990000001,
+            "item_id": 59999,
+            "color": "Cobalt",
+            "price": 54.0,
+            "inventory": 45,
+            "upc": "614347660102",
+            "number_sold": 119,
+            "variant_url": "https://www.uncommongoods.com/product/10-in-1-convertible-shawl/599990000001"
+        },
+        {
+            "sku": 599990000002,
+            "item_id": 59999,
+            "color": "Burgundy",
+            "price": 54.0,
+            "inventory": 35,
+            "upc": "614347660300",
+            "number_sold": 245,
+            "variant_url": "https://www.uncommongoods.com/product/10-in-1-convertible-shawl/599990000002"
+        }
+    ]
+}
